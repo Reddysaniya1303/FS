@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Add Color</title>
+</head>
+<body>
+<input type="text" id="task" placeholder="Enter task">
+<button onclick="addTask()">Add Task</button>
+<ul id="list"></ul>
+<script>
+function addTask(){
+let li=document.createElement("li");
+li.innerText=document.getElementById("task").value;
+document.getElementById("list").appendChild(li);
+}
+</script>
+</body>
+</html>
